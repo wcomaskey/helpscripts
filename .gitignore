@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+
+# Jupyter/VSCode
+.ipynb_checkpoints/
+*.ipynb
+.vscode/
+
+# Add to .gitignore
+.env*
+*.pem
+*.key
+*_secret*
+*password*
+config/secrets.yml
